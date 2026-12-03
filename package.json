@@ -1,15 +1,22 @@
 {
   "name": "@bivrotha/prebid-rtd",
   "version": "0.1.0",
-  "private": true,
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
-  "files": ["dist"],
+  "main": "./dist/bivrothaRtdProvider.js",
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "typecheck": "tsc --noEmit -p .",
     "lint": "biome ci .",
     "test": "vitest run",
     "build": "node scripts/build.mjs",
-    "size": "size-limit"
+    "size": "size-limit",
+    "prepublishOnly": "pnpm build && pnpm test"
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
