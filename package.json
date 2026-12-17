@@ -1,6 +1,7 @@
 {
   "name": "@bivrotha/prebid-rtd",
   "version": "0.1.0",
+  "repository": { "type": "git", "url": "git+https://github.com/bivrotha-dev/bivrotha-prebid-rtd.git" },
   "license": "Apache-2.0",
   "publishConfig": {
     "access": "public"
