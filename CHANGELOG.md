@@ -5,5 +5,6 @@ All notable changes to this SDK. Format: [Keep a Changelog](https://keepachangel
 ## [0.1.1] - 2026-12-17
 
 ### Added
+
 - `bivrotha` RTD submodule: consented, k-anonymous audience keys in `ortb2.user.data`.
 - Built in `prepublishOnly`.

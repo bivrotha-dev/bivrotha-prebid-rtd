@@ -10,7 +10,13 @@ Not on npm yet. Build from the mirror (`npm run build`); the bundle registers it
 pbjs.setConfig({
   realTimeData: {
     auctionDelay: 100,
-    dataProviders: [{ name: "bivrotha", waitForIt: true, params: { endpoint: "<signals URL for your property>", sid: "<optional site id>" } }],
+    dataProviders: [
+      {
+        name: "bivrotha",
+        waitForIt: true,
+        params: { endpoint: "<signals URL for your property>", sid: "<optional site id>" },
+      },
+    ],
   },
 });
 ```
