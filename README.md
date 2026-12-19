@@ -38,4 +38,4 @@ No request is made without consent. Under GDPR, TCF purposes 3 and 4 are require
 
 Apache-2.0.
 
-This repository is a read-only mirror of the package in the Bivrotha monorepo. Open issues here; changes land upstream and sync automatically.
+This repository is a read-only mirror of the package in the Bivrotha monorepo. Open issues [here](https://github.com/bivrotha-dev/bivrotha-prebid-rtd/issues/new?template=sdk.yml); changes land upstream and sync automatically.
