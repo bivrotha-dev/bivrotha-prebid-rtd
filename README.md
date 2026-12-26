@@ -1,5 +1,7 @@
 # @bivrotha/prebid-rtd
 
+> **Status: maintained, not developed.** It keeps working and gets fixes; no new features are planned.
+
 Prebid.js real-time data submodule (`bivrotha`) that adds the visitor's consented, k-anonymous Bivrotha audience keys to bid requests (`ortb2.user.data`, name `bivrotha.com`) and to ad-server targeting (`bv_aud`).
 
 ## Install
